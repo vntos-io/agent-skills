@@ -1,7 +1,12 @@
 {
   "name": "vntos",
-  "owner": { "name": "VNTOS", "url": "https://vntos.io" },
-  "metadata": { "description": "Agent skills from VNTOS, the ones Peter Mullen uses every day, for Claude, ChatGPT, Codex and Cursor. Each is one readable SKILL.md." },
+  "owner": {
+    "name": "VNTOS",
+    "url": "https://vntos.io"
+  },
+  "metadata": {
+    "description": "Agent skills from VNTOS, the ones Peter Mullen uses every day, for Claude, ChatGPT, Codex and Cursor. Each is one readable SKILL.md."
+  },
   "plugins": [
     {
       "name": "meeting-prep",
@@ -9,11 +14,43 @@
       "version": "1.1.0",
       "source": "./",
       "strict": false,
-      "skills": ["./skills/meeting-prep"],
-      "author": { "name": "Peter Mullen", "url": "https://vntos.io" },
+      "skills": [
+        "./skills/meeting-prep"
+      ],
+      "author": {
+        "name": "Peter Mullen",
+        "url": "https://vntos.io"
+      },
       "homepage": "https://vntos.io/resources/skills/meeting-prep",
       "license": "MIT",
-      "keywords": ["meetings", "sales", "networking", "prep"]
+      "keywords": [
+        "meetings",
+        "sales",
+        "networking",
+        "prep"
+      ]
+    },
+    {
+      "name": "meeting-notes",
+      "description": "After a call, a one-minute notes card: what was decided, what you owe and what they owe (in their words, with dates), what they cared about, and the one next step. Then the follow-up, drafted.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/meeting-notes"
+      ],
+      "author": {
+        "name": "Peter Mullen",
+        "url": "https://vntos.io"
+      },
+      "homepage": "https://vntos.io/resources/skills/meeting-notes",
+      "license": "MIT",
+      "keywords": [
+        "meetings",
+        "notes",
+        "follow-up",
+        "sales"
+      ]
     }
   ]
 }

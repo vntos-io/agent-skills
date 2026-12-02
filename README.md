@@ -11,8 +11,9 @@ Each skill is one plain file, `SKILL.md`, written to the open [Agent Skills](htt
 | Skill | What it does |
 |---|---|
 | [Meeting prep](skills/meeting-prep/SKILL.md) | For back-to-back calls. Reads your last emails with the person and what's changed for them, then gives you a one-minute card: who they are and what's new, an opener that starts with them, where you left off, the win, what they want, what you can give them, your ask and questions. |
+| [Meeting notes](skills/meeting-notes/SKILL.md) | For after the call. Paste your notes or a transcript from a notetaker like Granola, and it gives you a one-minute card: what was decided, what you owe and what they owe in their words with dates, what they cared about and the one next step. Then it drafts the follow-up. |
 
-A follow-up tracker, meeting notes and a writing check are next. Each one gets a page on [vntos.io](https://vntos.io/resources?type=skill) with a sample of what you get.
+A follow-up tracker and a writing check are next. Each one gets a page on [vntos.io](https://vntos.io/resources?type=skill) with a sample of what you get.
 
 ## Add a skill
 
@@ -29,9 +30,10 @@ If you don't see Skills, turn on code execution first under Settings, then Capab
 ```bash
 claude plugin marketplace add vntos-io/agent-skills
 claude plugin install meeting-prep@vntos
+claude plugin install meeting-notes@vntos
 ```
 
-Then start a new session, or run `/reload-plugins` in one that's already open. Type `/meeting-prep`, or just ask for prep.
+Then start a new session, or run `/reload-plugins` in one that's already open. Type `/meeting-prep` or `/meeting-notes`, or just ask for prep or paste your notes.
 
 ### ChatGPT
 
