@@ -51,6 +51,28 @@
         "follow-up",
         "sales"
       ]
+    },
+    {
+      "name": "daily-recap",
+      "description": "At the end of the day, a short journal entry of what you did: what shipped, who you talked to, what you promised, where you got stuck and one question for tomorrow. One dated file a day.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/daily-recap"
+      ],
+      "author": {
+        "name": "Peter Mullen",
+        "url": "https://vntos.io"
+      },
+      "homepage": "https://vntos.io/resources/skills/daily-recap",
+      "license": "MIT",
+      "keywords": [
+        "journal",
+        "daily",
+        "productivity",
+        "review"
+      ]
     }
   ]
 }

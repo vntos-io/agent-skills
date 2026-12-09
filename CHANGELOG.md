@@ -2,6 +2,12 @@
 
 Each skill has its own version. A skill keeps its name and its job; 1.0 to 1.1 is an improvement, 2.0 means it works noticeably differently.
 
+## daily-recap
+
+### 1.0.0 (2026-12-09)
+
+First public version.
+
 ## meeting-notes
 
 ### 1.0.0 (2026-12-02)
