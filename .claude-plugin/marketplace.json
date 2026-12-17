@@ -73,6 +73,28 @@
         "productivity",
         "review"
       ]
+    },
+    {
+      "name": "weekly-review",
+      "description": "At the end of the week, an honest review from your daily entries: the week in a few sentences, wins, what didn't happen, promises still open, decisions, a note from a friend with one change to try and one question for Monday.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/weekly-review"
+      ],
+      "author": {
+        "name": "Peter Mullen",
+        "url": "https://vntos.io"
+      },
+      "homepage": "https://vntos.io/resources/skills/weekly-review",
+      "license": "MIT",
+      "keywords": [
+        "weekly review",
+        "journal",
+        "productivity",
+        "reflection"
+      ]
     }
   ]
 }
